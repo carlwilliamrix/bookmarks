@@ -1,50 +1,40 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Project Constitution: Static Web App
 
-## Core Principles
+This document outlines the core principles and technical specifications for this project.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 1. Project Type
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+This project is a **Static Web Application**. It will consist of HTML, CSS, and JavaScript files that can be served directly from a web server without any server-side processing.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+## 2. File Structure
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+The project must adhere to the following file structure:
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+-   `index.html`: The main entry point of the application. It must be located in the root directory.
+-   `/styles/`: This directory will contain all CSS files for styling the application. A main stylesheet (e.g., `main.css`) should be linked from `index.html`.
+-   `/scripts/`: This directory will contain all JavaScript files for application logic and interactivity. A main script file (e.g., `app.js`) should be linked from `index.html`.
+-   `/assets/`: This directory will contain all static assets like images, fonts, etc.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## 3. Core Technologies
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+-   **HTML5**: For content structure and semantics.
+-   **CSS3**: For styling and layout.
+-   **JavaScript (ES6+)**: For interactivity and client-side logic.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+No server-side languages (like PHP, Node.js, Python, etc.) or databases are required for the core application.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## 4. Dependencies
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+-   No external JavaScript frameworks (like React, Vue, Angular) are required by default. If used, they must be included in the project's dependency management.
+-   No CSS frameworks (like Bootstrap, Tailwind) are required by default.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+## 5. Build & Deployment
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+-   The application must be buildable into a distributable format (e.g., a `dist` or `build` folder).
+-   The application must be deployable to any static web hosting service (e.g., GitHub Pages, Netlify, Vercel).
+
+## 6. Guiding Principles
+
+-   **Simplicity**: Keep the architecture and codebase as simple as possible.
+-   **Performance**: Optimize for fast loading times.
+-   **Accessibility**: Ensure the application is accessible to all users.
